@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.venv/
+data/*.o
+data/*.map
+data/*.bin
+data/*.chr
+data/run.mp4
+data/*.png
+!data/cover.png
+!data/start.png
+!data/map.png
+.local/
